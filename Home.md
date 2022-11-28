@@ -6,13 +6,13 @@
 
 &nbsp;
 
-## 📖 그라운드 룰
+## 📖 Ground Rule
 
 * [Convention](https://github.com/YAPP-Github/21st-iOS-Team-2-iOS/wiki/Convention)
 * [Github](https://github.com/YAPP-Github/21st-iOS-Team-2-iOS/wiki/Github)
 
 &nbsp;
 
-## 🛠 기술
+## 🛠 Skill
 
 * [기술 스택](https://github.com/YAPP-Github/21st-iOS-Team-2-iOS/wiki/Skill)
