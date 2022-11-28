@@ -1,1 +1,18 @@
-Welcome to the 21st-iOS-Team-2-iOS wiki!
+## 👩🏻‍💻 개발자 소개
+
+|아리(Ari)|에단(Ethan)|썬(Sun)|
+|:-:|:-:|:-:|
+|<img src="https://i.imgur.com/azs2STQ.png" width="200">|.|.|
+
+&nbsp;
+
+## 📖 그라운드 룰
+
+* [Convention]()
+* [Github]()
+
+&nbsp;
+
+## 🛠 기술
+
+* [기술 스택]()
