@@ -2,7 +2,7 @@
 
 |아리(Ari)|에단(Ethan)|썬(Sun)|
 |:-:|:-:|:-:|
-|<img src="https://i.imgur.com/azs2STQ.png" width="200">|.|.|
+|<img src="https://i.imgur.com/azs2STQ.png" width="200">|<img src="https://avatars.githubusercontent.com/u/87598209?v=4" width="200">|<img src="https://avatars.githubusercontent.com/u/77915491?v=4" width="200">|
 
 &nbsp;
 
