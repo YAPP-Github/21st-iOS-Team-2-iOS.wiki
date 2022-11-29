@@ -44,7 +44,7 @@ Contributor로서 다음과 같은 지침을 준수해주세요.
     > **hotfix** : master 브랜치로 배포를 했는데 버그가 생겼을 떄 긴급 수정하는 브랜치
     > 
 3. 코드를 작성하여 해당 Issue를 해결해주세요.
-4. [[Git Commit Message Convention](notion://www.notion.so/yapp-workspace/CONTRIBUTING-md-a102c47fd03444b990545a2f74c7616c#git-commit-message-convention)](notion://www.notion.so/yapp-workspace/CONTRIBUTING-md-a102c47fd03444b990545a2f74c7616c#git-commit-message-convention) 규칙을 따르는 커밋 메시지를 사용하여 커밋해주세요.
+4. [Git Commit Message Convention](https://www.notion.so/CONTRIBUTING-md-a102c47fd03444b990545a2f74c7616c) 규칙을 따르는 커밋 메시지를 사용하여 커밋해주세요.
 5. 해당 브랜치에 push해주세요.
 6. Github에서 템플릿 컨벤션을 준수하여 Pull Request를 제출해주세요.
 
@@ -54,7 +54,7 @@ Contributor로서 다음과 같은 지침을 준수해주세요.
 
 PR의 reivewer라면 다음 사항을 따라주세요:
 
-1. 코드 리뷰는 [[뱅크샐러드의 Pn룰](https://blog.banksalad.com/tech/banksalad-code-review-culture/)](https://blog.banksalad.com/tech/banksalad-code-review-culture/)을 따릅니다.
+1. 코드 리뷰는 [뱅크샐러드의 Pn룰](https://blog.banksalad.com/tech/banksalad-code-review-culture/)을 따릅니다.
     
     1-1. **Pn룰**
     
