@@ -1,4 +1,3 @@
-# FITFTY Contributing Guide
 
 Contributor로서 다음과 같은 지침을 준수해주세요.
 
