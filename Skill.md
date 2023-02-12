@@ -18,6 +18,8 @@
 ## 라이브러리
 
 - Moya
+- Kingfisher
+- Amplify
 
 ## 의존성 관리 도구
 
